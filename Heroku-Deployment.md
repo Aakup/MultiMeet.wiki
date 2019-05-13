@@ -9,7 +9,7 @@
 - if don’t have ref to origin: run `git remote add origin https://github.com/Aakup/MultiMeet`
 - run `git pull origin master`, then `git push heroku master`
 - remember to run `heroku rake db:migrate`
-- safest option: reset database `heroku pg:reset DATABASE`
+- safest option: reset database `heroku pg:reset DATABASE` (drops database), then run `heroku rake db:reset`
 
 ## issues and fixes for deploying on heroku
 
